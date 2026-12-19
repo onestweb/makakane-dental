@@ -28,7 +28,7 @@ export default function TanaStreet() {
   });
 
   return (
-    <section ref={ref} id="find-us" aria-labelledby="tana-h" className="bg-header-background py-[clamp(5rem,11vw,9rem)] text-white">
+    <section ref={ref} id="find-us" aria-labelledby="tana-h" className="bg-header-background py-section text-white">
       <div className="wrap grid gap-14 lg:grid-cols-[1fr_1fr] lg:items-end lg:gap-20">
         <div data-arch className="aspect-[4/5] overflow-hidden rounded-t-[999px] bg-white/10 lg:aspect-[5/6]">
           <iframe title={`Map showing ${SITE.name}`} src={SITE.mapEmbed} loading="lazy" className="size-full border-0" referrerPolicy="no-referrer-when-downgrade" />

@@ -48,7 +48,7 @@ export default function Why() {
   });
 
   return (
-    <section ref={ref} id="why" aria-labelledby="why-h" className="overflow-hidden py-[clamp(5rem,11vw,9rem)]">
+    <section ref={ref} id="why" aria-labelledby="why-h" className="overflow-hidden py-section">
       <div className="wrap">
         <h2 id="why-h" className="text-[18px] font-bold text-brand [font-family:var(--font-body-face)]">
           {TITLE}

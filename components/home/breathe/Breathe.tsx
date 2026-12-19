@@ -35,7 +35,7 @@ export default function Breathe() {
   const run = on ? "running" : "paused";
 
   return (
-    <section id="breathe" aria-labelledby="breathe-h" className="bg-brand py-[clamp(5rem,11vw,9rem)] text-white">
+    <section id="breathe" aria-labelledby="breathe-h" className="bg-brand py-section text-white">
       <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <div>
           <h2 id="breathe-h" className="text-[clamp(2.4rem,5vw,4.6rem)] leading-[1] tracking-[-0.015em]">

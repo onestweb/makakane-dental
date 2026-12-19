@@ -35,7 +35,7 @@ export default function ArchHero({ title, text, photo, children }: Props) {
     <section ref={ref} id="hero" aria-labelledby="page-h" className="overflow-hidden bg-header-background pt-32 text-white lg:pt-36">
       <div className="wrap grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-16">
         <div className="pb-4 lg:pb-[clamp(4rem,8vw,7rem)]">
-          <h1 id="page-h" className="text-[clamp(2.7rem,6.2vw,5.8rem)] font-normal leading-[1] tracking-[-0.02em]">
+          <h1 id="page-h" className="text-[clamp(2.6rem,5.2vw,5rem)] font-normal leading-[1] tracking-[-0.02em]">
             <SplitWords>{title}</SplitWords>
           </h1>
           <p data-up className="mt-7 max-w-md text-[19px] leading-[1.7] text-white/85">

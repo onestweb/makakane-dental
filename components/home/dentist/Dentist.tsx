@@ -47,7 +47,7 @@ export default function Dentist() {
   });
 
   return (
-    <section ref={ref} id="dentist" aria-labelledby="dentist-h" className="py-[clamp(5rem,11vw,9rem)] text-center">
+    <section ref={ref} id="dentist" aria-labelledby="dentist-h" className="py-section text-center">
       <div className="wrap">
         <Mark className="mx-auto h-14 w-auto" />
         <h2 id="dentist-h" data-up className="mt-6 text-[clamp(3rem,9vw,8rem)] leading-[0.95] tracking-[-0.02em] text-brand">

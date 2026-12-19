@@ -55,7 +55,7 @@ export default function FirstHour() {
   });
 
   return (
-    <section ref={ref} id="first-hour" aria-labelledby="hour-h" className="bg-surface py-[clamp(5rem,11vw,9rem)]">
+    <section ref={ref} id="first-hour" aria-labelledby="hour-h" className="bg-surface py-section">
       <div className="wrap">
         <h2 id="hour-h" className="max-w-2xl text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">
           Your first visit, minute by minute

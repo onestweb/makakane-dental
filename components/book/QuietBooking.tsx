@@ -72,7 +72,7 @@ export default function QuietBooking() {
   const field = "min-h-14 w-full rounded-control bg-white px-5 text-[16px] outline-none ring-2 ring-transparent focus:ring-brand";
 
   return (
-    <section id="contact" aria-labelledby="quiet-h" className="py-[clamp(5rem,11vw,9rem)]">
+    <section id="contact" aria-labelledby="quiet-h" className="py-section">
       <span id="book" className="block scroll-mt-28" />
       <div className="wrap">
         <h2 id="quiet-h" className="max-w-2xl text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">

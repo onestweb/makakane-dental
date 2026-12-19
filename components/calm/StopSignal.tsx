@@ -44,11 +44,11 @@ export default function StopSignal() {
   });
 
   return (
-    <section ref={ref} id="stop-signal" aria-labelledby="stop-h" className="py-[clamp(5rem,11vw,9rem)]">
+    <section ref={ref} id="stop-signal" aria-labelledby="stop-h" className="py-section">
       <div className="wrap grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
         <div>
           <h2 id="stop-h" className="text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">
-            Raise your hand, and everything stops
+            Raise a hand, it all stops
           </h2>
           <p className="mt-5 max-w-md text-[18px] leading-[1.7] text-muted">Agree a stop signal before anything starts. Try it here.</p>
           <div className="relative mt-10 overflow-hidden rounded-[40px]">

@@ -76,7 +76,7 @@ export default function Ladder() {
   });
 
   return (
-    <section ref={ref} id="ladder" aria-labelledby="ladder-h" className="py-[clamp(5rem,11vw,9rem)]">
+    <section ref={ref} id="ladder" aria-labelledby="ladder-h" className="py-section">
       <div className="wrap">
         <h2 id="ladder-h" className="max-w-3xl text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">
           The least we can do comes first

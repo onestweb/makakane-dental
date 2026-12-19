@@ -18,7 +18,7 @@ export default function SavingTeethPage() {
   return (
     <>
       <ArchHero
-        title="We'd rather save it than pull it"
+        title="Save it, don't pull it"
         text="Patients say Dr Makakane works to keep their teeth. Every treatment, from the smallest to the last resort, and why each one comes when it does."
         photo={{ src: "/photos/mirror-check.jpg", alt: "A dentist checking a patient's teeth with a mirror", pos: "55% 40%" }}
       />

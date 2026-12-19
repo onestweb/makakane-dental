@@ -19,7 +19,7 @@ export default function CalmPage() {
   return (
     <>
       <ArchHero
-        title="Nervous? You're in the right place"
+        title="Nervous? Start here"
         text="Patients describe Dr Makakane as patient, polite and good with nerves. Here is everything that happens, so nothing is a surprise."
         photo={{ src: "/photos/waiting.jpg", alt: "A patient sitting calmly in the dental chair", pos: "50% 35%" }}
       >

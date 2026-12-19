@@ -32,7 +32,7 @@ import { SITE } from "@/components/ui/site";
 /* ==================================================================
    1. CONTENT
    ================================================================== */
-const LINES = ["Nervous about", "the dentist?", "Take your time."];
+const LINES = ["Nervous?", "Take your time."];
 const TEXT = "Dr P Makakane in Doorn is known for being patient and polite, and for working to save your teeth. We go at your pace.";
 const VIDEO = { src: "/video/hero.mp4", poster: "/video/hero-poster.jpg", label: "A calm patient listening to her dentist" };
 
@@ -64,7 +64,7 @@ export default function Hero() {
           <h1 id="hero-heading" className="font-normal text-[clamp(2.8rem,6.4vw,6.4rem)] leading-[0.98] tracking-[-0.02em]">
             {LINES.map((l, i) => (
               <span key={l} className="block overflow-hidden pb-[0.06em]">
-                <span data-line className={`block ${i === 2 ? "text-[#f2a7b5]" : ""}`}>
+                <span data-line className={`block lg:whitespace-nowrap ${i === LINES.length - 1 ? "text-[#f2a7b5]" : ""}`}>
                   {l}
                 </span>
               </span>

@@ -25,7 +25,7 @@ import { gsap, useGsap } from "@/components/ui/motion/motion";
 /* ==================================================================
    1. CONTENT
    ================================================================== */
-const LINES = ["A small practice in Doorn", "where nobody is hurried,", "and every tooth is worth saving."];
+const LINES = ["No rushing here.", "Saving teeth first."];
 const BODY = "Dr P Makakane runs a general dental practice at 4 Tana Street. Patients describe her as patient and polite, good with people who are nervous, and careful to save teeth rather than pull them. Every visit starts with a conversation, and nothing happens until you're ready.";
 const PHOTO = { src: "/photos/clip-1.jpg", alt: "A calm patient listening to her dentist", pos: "50% 30%" };
 
@@ -42,7 +42,7 @@ export default function Practice() {
   });
 
   return (
-    <section ref={ref} id="practice" aria-labelledby="practice-h" className="bg-surface py-[clamp(6rem,13vw,11rem)]">
+    <section ref={ref} id="practice" aria-labelledby="practice-h" className="bg-surface py-section">
       <div className="wrap grid items-center gap-14 lg:grid-cols-[1.3fr_0.7fr] lg:gap-20">
         <div>
           <h2 id="practice-h" className="text-[clamp(2.2rem,4.6vw,4.4rem)] leading-[1.08] tracking-[-0.015em] text-brand">

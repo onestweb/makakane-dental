@@ -19,7 +19,7 @@ type Props = { id: string; title: string; items: { q: string; a: string }[] };
 export default function SoftAnswers({ id, title, items }: Props) {
   const [i, setI] = useState(0);
   return (
-    <Reveal id={id} labelledBy={`${id}-h`} className="py-[clamp(5rem,11vw,9rem)]">
+    <Reveal id={id} labelledBy={`${id}-h`} className="py-section">
       <div className="wrap">
         <h2 id={`${id}-h`} className="max-w-2xl text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">
           {title}
