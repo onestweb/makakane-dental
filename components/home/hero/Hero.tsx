@@ -74,7 +74,7 @@ export default function Hero() {
             {TEXT}
           </p>
           <div data-up className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-4">
-            <Button href="/contact" size="lg">
+            <Button href="/book" size="lg">
               Book gently
             </Button>
             <a href={`tel:${SITE.phone.tel}`} className="py-2 text-[17px] font-semibold underline decoration-[#f2a7b5] decoration-2 underline-offset-[6px]">

@@ -62,7 +62,7 @@ export default function FirstVisit() {
           ))}
         </ol>
         <div className="mt-14 text-center">
-          <Button href="/contact" size="lg">
+          <Button href="/book" size="lg">
             Book when you're ready
           </Button>
         </div>

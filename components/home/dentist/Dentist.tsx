@@ -33,7 +33,7 @@ import { SITE } from "@/components/ui/site";
    ================================================================== */
 const BIO = "Dr Makakane looks after patients of every age at 4 Tana Street in Doorn. Patients who were once afraid of the dentist write that she is patient, polite and gentle, and that she works hard to save teeth. Tell her what worries you; she'll explain each step before she starts."; // CONFIRM
 const FOCUS = "General dentistry, fillings and root canals, gentle extractions, and care for nervous patients."; // CONFIRM
-const ROOM = { src: "/photos/surgery-room-team.jpg", alt: "The treatment room, calm and ready", pos: "45% 50%" };
+const ROOM = { src: "/photos/waiting.jpg", alt: "A patient sitting calmly in the dental chair", pos: "50% 40%" };
 
 /* ==================================================================
    2. SECTION

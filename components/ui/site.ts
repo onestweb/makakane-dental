@@ -61,17 +61,17 @@ export const SITE = {
    ================================================================== */
 
 export const NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "About the practice", href: "/#practice" },
-  { label: "Treatments", href: "/treatments" },
-  { label: "Contact", href: "/contact" },
+  { label: "Nervous? Start here", href: "/calm" },
+  { label: "Saving teeth", href: "/saving-teeth" },
+  { label: "Book a quiet time", href: "/book" },
 ] as const;
 
 export const FOOTER_LINKS: { label: string; href: string }[] = [
+  { label: "Home", href: "/" },
   ...NAV_LINKS,
-  { label: "Your first visit", href: "/#first-visit" },
-  { label: "Meet the dentist", href: "/#dentist" },
-  { label: "Questions", href: "/#faq" },
+  { label: "Your stop signal", href: "/calm#stop-signal" },
+  { label: "Your first visit", href: "/calm#first-hour" },
+  { label: "Tana Street and hours", href: "/book#find-us" },
   { label: "Privacy", href: "/privacy" },
 ];
 

@@ -1,7 +1,7 @@
 /* ==================================================================
    CONTENT (treatments, questions and visit steps)
    ------------------------------------------------------------------
-   Shared by the home page, the treatments page, the contact page and
+   Shared by the home page, the treatments page, the booking page and
    the assistant, so a treatment or an answer only changes here.
 
    TO CONFIRM: the practice has not published its treatment list.
@@ -52,7 +52,7 @@ export const VISIT_STEPS = [
 ];
 
 export const HOME_FAQ = [
-  { q: "How do I book an appointment?", a: "Call the practice on " + SITE.phone.display + ", send a request on the contact page, or message us on WhatsApp." },
+  { q: "How do I book an appointment?", a: "Call the practice on " + SITE.phone.display + ", send a request on the booking page, or message us on WhatsApp." },
   { q: "Where is the practice?", a: `${SITE.addressLine}. ${SITE.landmark}.` },
   { q: "What are your hours?", a: HOURS_LINE + " Closed on public holidays." },
   { q: "Which treatments do you offer?", a: "Check-ups, cleaning, fillings, extractions, root canals, crowns and bridges, dentures, whitening and children's dentistry. See the treatments page for each one." },
@@ -75,4 +75,13 @@ export const CONTACT_FAQ = [
   { q: "What are the hours?", a: HOURS_LINE },
   { q: "How can I reschedule?", a: "Call the practice or send a WhatsApp message, and we'll move you to another time." },
   { q: "What if I can't make it?", a: "Please let us know as early as you can, so we can give your time to someone else who needs it." },
+];
+
+/** For nervous patients. Dr Makakane's reviews say he is patient, polite and good with nerves; the details are typical and need confirming. */
+export const NERVOUS_FAQ = [
+  { q: "I haven't been in years. Will you judge me?", a: "No. Many people stay away because of one bad visit. We start from where you are today, and nobody lectures you." },
+  { q: "Can the first visit be just a talk?", a: "Yes. Ask for a talk-only first visit when you book, and nothing happens in the chair unless you want it to." }, // CONFIRM
+  { q: "What if it hurts?", a: "The area is numbed and checked before anything starts, and you can raise your hand to stop at any point." },
+  { q: "Can I bring someone with me?", a: "Yes, bring someone you trust. Tell reception when you book." }, // CONFIRM
+  { q: "What should I tell you when I book?", a: "Anything that worries you: a bad experience, a gag reflex, needles, sounds. The booking page has a place for it." },
 ];

@@ -57,7 +57,7 @@ export default function Practice() {
               {BODY}
             </p>
             <div data-up className="mt-9">
-              <Button href="/treatments">See the treatments</Button>
+              <Button href="/saving-teeth">See the treatments</Button>
             </div>
           </div>
         </div>

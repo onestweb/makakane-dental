@@ -30,13 +30,13 @@ import { TREATMENTS } from "@/lib/content";
 const TITLE = "Care at your pace";
 const TEXT = "Everyday dentistry for the whole family, always explained first.";
 const ROW = [
-  { id: "check-up", src: "/photos/dentist-patient-light.jpg", pos: "60% 40%" },
-  { id: "cleaning", src: "/photos/hygienist-explaining.jpg", pos: "40% 40%" },
-  { id: "fillings", src: "/photos/dentist-loupes.jpg", pos: "45% 40%" },
-  { id: "root-canal", src: "/photos/microscope-treatment.jpg", pos: "50% 30%" },
-  { id: "extractions", src: "/photos/patient-chair-view.jpg", pos: "50% 50%" },
-  { id: "dentures", src: "/photos/two-dentists-scan.jpg", pos: "50% 40%" },
-  { id: "children", src: "/photos/smile-photo.jpg", pos: "50% 40%" },
+  { id: "check-up", src: "/photos/mirror-check.jpg", pos: "60% 40%" },
+  { id: "cleaning", src: "/photos/cleaning.jpg", pos: "40% 40%" },
+  { id: "fillings", src: "/photos/curing.jpg", pos: "45% 40%" },
+  { id: "root-canal", src: "/photos/two-dentists.jpg", pos: "50% 30%" },
+  { id: "extractions", src: "/photos/open-wide.jpg", pos: "50% 50%" },
+  { id: "dentures", src: "/photos/gentle-exam.jpg", pos: "50% 40%" },
+  { id: "children", src: "/photos/waiting.jpg", pos: "50% 40%" },
 ];
 const DESKTOP = "(min-width: 1024px) and (min-height: 680px)";
 
@@ -80,7 +80,7 @@ export default function Services() {
         <ul data-track className="flex snap-x snap-mandatory gap-6 overflow-x-auto px-[var(--gutter)] pb-24 lg:w-max lg:snap-none lg:overflow-visible lg:pb-28">
           {items.map(({ id, t, src, pos }) => (
             <li key={id} data-card className="w-[70vw] shrink-0 snap-center sm:w-[40vw] lg:w-[min(22vw,20rem)]">
-              <Link href={`/treatments#${id}`} className="group block text-center">
+              <Link href={`/saving-teeth#${id}`} className="group block text-center">
                 <span className="relative block aspect-[3/4] overflow-hidden rounded-[999px_999px_32px_32px]">
                   <Image src={src} alt="" fill sizes="(min-width:1024px) 22vw, 70vw" className="object-cover transition-transform duration-1000 ease-site group-hover:scale-105" style={{ objectPosition: pos }} />
                 </span>
