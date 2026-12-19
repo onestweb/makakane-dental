@@ -13,6 +13,10 @@
    Client reference: kopp portfolio "Arc scroll" (cards follow a curved
    path, slightly rotating as you scroll horizontally).
 
+   Hover grow (after Framer "Hover-Grow Carousel"): the card under the
+   pointer grows a little taller than its neighbours, and the whole
+   section behind takes on that photo's colours, softly blurred.
+
    Sections in this file:
      1. CONTENT
      2. SECTION
@@ -20,7 +24,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { gsap, useGsap } from "@/components/ui/motion/motion";
 import { TREATMENTS } from "@/lib/content";
 
@@ -45,6 +49,7 @@ const DESKTOP = "(min-width: 1024px) and (min-height: 680px)";
    ================================================================== */
 export default function Services() {
   const ref = useRef<HTMLElement | null>(null);
+  const [on, setOn] = useState(0);
   const items = ROW.map((r) => ({ ...r, t: TREATMENTS.find((t) => t.id === r.id)! })).filter((r) => r.t);
 
   useGsap(ref, (root) => {
@@ -69,8 +74,15 @@ export default function Services() {
   });
 
   return (
-    <section ref={ref} id="services" aria-labelledby="services-h" className="overflow-hidden bg-surface">
-      <div data-stage className="flex flex-col justify-center gap-12 py-section lg:h-svh lg:py-0">
+    <section ref={ref} id="services" aria-labelledby="services-h" className="relative overflow-hidden bg-surface">
+      {/* The room takes on the colour of the card in hand */}
+      <div aria-hidden className="absolute inset-0">
+        {items.map(({ id, src }, i) => (
+          <Image key={id} src={src} alt="" fill sizes="40vw" className={`scale-125 object-cover blur-3xl transition-opacity duration-1000 ease-site ${on === i ? "opacity-60" : "opacity-0"}`} />
+        ))}
+        <div className="absolute inset-0 bg-[rgba(248,236,236,.55)]" />
+      </div>
+      <div data-stage className="relative flex flex-col justify-center gap-12 py-section lg:h-svh lg:py-0">
         <div className="wrap flex flex-wrap items-end justify-between gap-4">
           <h2 id="services-h" className="text-[clamp(2.6rem,6vw,5.4rem)] leading-[0.98] tracking-[-0.015em] text-brand">
             {TITLE}
@@ -80,8 +92,8 @@ export default function Services() {
         <ul data-track className="flex snap-x snap-mandatory gap-6 overflow-x-auto px-[var(--gutter)] pb-24 lg:w-max lg:snap-none lg:overflow-visible lg:pb-28">
           {items.map(({ id, t, src, pos }) => (
             <li key={id} data-card className="w-[70vw] shrink-0 snap-center sm:w-[40vw] lg:w-[min(22vw,20rem)]">
-              <Link href={`/saving-teeth#${id}`} className="group block text-center">
-                <span className="relative block aspect-[3/4] overflow-hidden rounded-[999px_999px_32px_32px]">
+              <Link href={`/saving-teeth#${id}`} onMouseEnter={() => setOn(items.findIndex((x) => x.id === id))} onFocus={() => setOn(items.findIndex((x) => x.id === id))} className="group block text-center">
+                <span className={`relative block aspect-[3/4] origin-bottom overflow-hidden rounded-[999px_999px_32px_32px] transition-transform duration-700 ease-site ${items[on]?.id === id ? "lg:scale-[1.12]" : "lg:scale-95"}`}>
                   <Image src={src} alt="" fill sizes="(min-width:1024px) 22vw, 70vw" className="object-cover transition-transform duration-1000 ease-site group-hover:scale-105" style={{ objectPosition: pos }} />
                 </span>
                 <span className="mt-5 block text-[clamp(1.4rem,2vw,1.8rem)] leading-[1.05] text-brand [font-family:var(--font-heading-face)]">{t.name}</span>
