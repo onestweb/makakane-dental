@@ -7,6 +7,7 @@ import BookingBand from "@/components/home/booking/BookingBand";
 import ArchHero from "@/components/inner/ArchHero";
 import Ladder from "@/components/saving/Ladder";
 import { TREATMENT_FAQ } from "@/lib/content";
+import BeforeAfter from "@/components/samples/BeforeAfter";
 
 export const metadata: Metadata = {
   title: "Treatments",
@@ -22,6 +23,7 @@ export default function TreatmentsPage() {
         photo={{ src: "/photos/mirror-check.jpg", alt: "A dentist checking a patient's teeth with a mirror", pos: "55% 40%" }}
       />
       <Ladder />
+      <BeforeAfter start={2} />
       <SoftAnswers id="treatment-questions" title="Questions about treatment" items={TREATMENT_FAQ} />
       <BookingBand title="Start with a conversation." text="Ask for an assessment, and mention anything that worries you about the visit." />
     </>
