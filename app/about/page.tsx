@@ -8,6 +8,7 @@ import StopSignal from "@/components/calm/StopSignal";
 import BookingBand from "@/components/home/booking/BookingBand";
 import Dentist from "@/components/home/dentist/Dentist";
 import ArchHero from "@/components/inner/ArchHero";
+import Team from "@/components/samples/Team";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -24,6 +25,7 @@ export default function AboutPage() {
       />
       <Approach />
       <Dentist />
+      <Team />
       <StopSignal />
       <FirstHour />
       <BookingBand />
