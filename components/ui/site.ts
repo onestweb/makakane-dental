@@ -23,8 +23,8 @@
 export const SITE = {
   name: "Dr P Makakane Dental",
   short: "Makakane",
-  tagline: "A patient, gentle dentist in Doorn. Good with nerves.",
-  description: "Dr P Makakane, 4 Tana Street, Doorn, Welkom. A patient, polite dentist who is good with nervous patients and works to save teeth. Call 081 273 9903.",
+  tagline: "Calm, respectful dental care in Doorn.",
+  description: "Dr P Makakane, 4 Tana Street, Doorn, Welkom. A calm, respectful approach to dental care, with room to say what worries you before treatment. Call 081 273 9903.",
   url: "https://makakane.onestweb.co.za", // CONFIRM the final domain
   verified: false, // demo: keeps search engines out until the practice approves
   street: "4 Tana Street",
@@ -48,10 +48,10 @@ export const SITE = {
     {days: "Sat", open: "08:00", close: "12:00"},
     {days: "Sun", closed: true},
   ] as { days: string; open?: string; close?: string; closed?: boolean }[],
-  holidays: "Closed on public holidays. For emergencies, call and follow the message.", // CONFIRM
+  holidays: "Please call to check public holiday hours.", // CONFIRM
   dentist: {
     name: "Dr P Makakane", // CONFIRM full name
-    title: "Dentist, BDS", // CONFIRM qualification
+    title: "Dentist", // CONFIRM: add the exact qualification and HPCSA registration
   },
   credit: { label: "Website by onestweb", href: "https://onestweb.co.za" },
 };
@@ -61,17 +61,20 @@ export const SITE = {
    ================================================================== */
 
 export const NAV_LINKS = [
-  { label: "Nervous? Start here", href: "/calm" },
-  { label: "Saving teeth", href: "/saving-teeth" },
-  { label: "Book a quiet time", href: "/book" },
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Treatments", href: "/treatments" },
 ] as const;
 
+/** The one main action, in the navbar, the phone menu and the pages. */
+export const CTA = { label: "Book Appointment", href: "/#book" } as const;
+
 export const FOOTER_LINKS: { label: string; href: string }[] = [
-  { label: "Home", href: "/" },
   ...NAV_LINKS,
-  { label: "Your stop signal", href: "/calm#stop-signal" },
-  { label: "Your first visit", href: "/calm#first-hour" },
-  { label: "Tana Street and hours", href: "/book#find-us" },
+  { label: "If you feel nervous", href: "/about#stop-signal" },
+  { label: "Your first visit", href: "/about#first-hour" },
+  { label: "Hours and map", href: "/#find-us" },
+  CTA,
   { label: "Privacy", href: "/privacy" },
 ];
 

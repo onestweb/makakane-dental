@@ -33,8 +33,8 @@ import { TREATMENTS } from "@/lib/content";
 /* ==================================================================
    1. CONTENT
    ================================================================== */
-const TITLE = "Care at your pace";
-const TEXT = "Everyday dentistry for the whole family, always explained first.";
+const TITLE = "Treatments, explained";
+const TEXT = "Everyday dentistry, starting with a conversation and an examination.";
 const ROW = [
   { id: "check-up", src: "/photos/mirror-check.jpg", pos: "60% 40%" },
   { id: "cleaning", src: "/photos/cleaning.jpg", pos: "40% 40%" },
@@ -103,7 +103,7 @@ export default function Services() {
         <ul data-track className="flex snap-x snap-mandatory gap-6 overflow-x-auto px-[var(--gutter)] pb-24 motion-safe:w-max motion-safe:snap-none motion-safe:overflow-visible motion-safe:pb-16 lg:motion-safe:pb-28">
           {items.map(({ id, t, src, pos }) => (
             <li key={id} data-card className="w-[70vw] shrink-0 snap-center sm:w-[40vw] motion-safe:w-[min(58vw,32svh)] sm:motion-safe:w-[min(36vw,34svh)] lg:w-[min(22vw,20rem)] lg:motion-safe:w-[min(22vw,20rem,34svh)]">
-              <Link href={`/saving-teeth#${id}`} onMouseEnter={() => setOn(items.findIndex((x) => x.id === id))} onFocus={() => setOn(items.findIndex((x) => x.id === id))} className="group block text-center">
+              <Link href={`/treatments#${id}`} onMouseEnter={() => setOn(items.findIndex((x) => x.id === id))} onFocus={() => setOn(items.findIndex((x) => x.id === id))} className="group block text-center">
                 <span className={`relative block aspect-[3/4] origin-bottom overflow-hidden rounded-[999px_999px_32px_32px] transition-transform duration-700 ease-site ${items[on]?.id === id ? "motion-safe:scale-[1.08] lg:motion-safe:scale-[1.12]" : "motion-safe:scale-95"}`}>
                   <Image src={src} alt="" fill sizes="(min-width:1024px) 22vw, 70vw" className="object-cover transition-transform duration-1000 ease-site group-hover:scale-105" style={{ objectPosition: pos }} />
                 </span>

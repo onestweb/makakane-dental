@@ -26,8 +26,8 @@ import { openWhatsApp } from "@/lib/wa";
    1. CONTENT
    ================================================================== */
 const FEEL = ["I'm fine with the dentist", "A little uneasy", "Nervous", "Very nervous", "I haven't been in years because of it"];
-const HELPS = ["A first visit that's only a talk", "The first appointment of the day", "A longer appointment, no rushing", "Someone to sit with me"];
-const REASONS = ["Check-up", "Something hurts", "A broken or loose tooth", "Cleaning", "Dentures", "I'd rather explain"];
+const HELPS = ["A talk before the examination", "An early appointment", "Someone to sit with me", "Help with access or mobility"];
+const REASONS = ["Check-up", "Not sure, assessment please", "Something hurts", "A broken or loose tooth", "Missing teeth", "I'd rather explain"];
 
 /* ==================================================================
    2. SECTION
@@ -55,12 +55,12 @@ export default function QuietBooking() {
     if (!f.get("consent")) return setErr("Please tick the box so we may use your details to reply.");
     setErr("");
     openWhatsApp([
-      `Hi Dr Makakane, I'd like to book.`,
+      `Hi Dr Makakane, I'd like to request an appointment.`,
       `Name: ${v("name")}`,
       `Number: ${v("phone")}`,
       `For: ${v("reason")}`,
       `How I feel about it: ${FEEL[feel]}`,
-      helps.length > 0 && `It would help to have: ${helps.join(", ").toLowerCase()}`,
+      helps.length > 0 && `I would like to ask for: ${helps.join(", ").toLowerCase()}`,
       `Preferred day: ${v("day") || "Any day"}`,
       `Reply by: ${v("method")}`,
       v("note") && `Note: ${v("note")}`,
@@ -78,7 +78,7 @@ export default function QuietBooking() {
         <h2 id="quiet-h" className="max-w-2xl text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">
           First, how do you feel about it?
         </h2>
-        <p className="mt-5 max-w-lg text-[18px] leading-[1.7] text-muted">There&rsquo;s no wrong answer. It goes straight to the dentist with your booking.</p>
+        <p className="mt-5 max-w-lg text-[18px] leading-[1.7] text-muted">There&rsquo;s no wrong answer. It goes to the practice with your request, and your appointment is set once they confirm a time.</p>
 
         {sent ? (
           <div className="mt-12 rounded-[40px] bg-surface p-8 sm:p-14" role="status">
@@ -100,7 +100,7 @@ export default function QuietBooking() {
                 <span>Very</span>
               </div>
               <fieldset className="mt-10">
-                <legend className="text-[17px] font-semibold">What would help? Pick any.</legend>
+                <legend className="text-[17px] font-semibold">What would you like to ask for? Pick any.</legend>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {HELPS.map((h) => {
                     const on = helps.includes(h);

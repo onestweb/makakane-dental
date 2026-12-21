@@ -27,12 +27,12 @@ import { gsap, useGsap } from "@/components/ui/motion/motion";
 /* ==================================================================
    1. CONTENT
    ================================================================== */
-const TITLE = "What patients say about her, in a word";
+const TITLE = "How we want a visit to feel";
 const WORDS = [
-  { word: "Patient.", line: "Time to explain, time to listen, and never a rush." },
-  { word: "Polite.", line: "Kind and respectful, from the first call to the last check." },
-  { word: "Gentle with nerves.", line: "If the dentist makes you anxious, tell us. We'll go slowly." },
-  { word: "Saves teeth.", line: "She works to keep your own teeth before anything is pulled." },
+  { word: "Patient.", line: "Say what worries you, and ask the same question twice if you need to." },
+  { word: "Polite.", line: "Nobody should be scolded about their teeth. Start from where you are today." },
+  { word: "Clear.", line: "Ask what happens next, what it may feel like and what it costs, before it starts." },
+  { word: "Thoughtful.", line: "The dentist examines whether a tooth can be restored, and explains the alternatives." },
 ];
 
 /* ==================================================================

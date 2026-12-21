@@ -3,6 +3,7 @@ import { Gloock, Mulish } from "next/font/google";
 import { GooFilter } from "@/components/buttons/Button";
 import Footer from "@/components/ui/footer/Footer";
 import Assistant from "@/components/ui/assistant/Assistant";
+import HashSettle from "@/components/ui/motion/HashSettle";
 import { SmoothScroll } from "@/components/ui/motion/motion";
 import Navbar from "@/components/ui/navbar/Navbar";
 import { SITE } from "@/components/ui/site";
@@ -14,7 +15,7 @@ const bodyFont = Mulish({ variable: "--font-body-face", subsets: ["latin"], weig
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: `${SITE.name} | A gentle dentist in Doorn, Welkom`, template: `%s | ${SITE.name}` },
+  title: { default: `${SITE.name} | Calm, respectful dental care in Doorn, Welkom`, template: `%s | ${SITE.name}` },
   description: SITE.description,
   robots: SITE.verified ? undefined : { index: false, follow: false },
   openGraph: { type: "website", locale: "en_ZA", siteName: SITE.name, title: `${SITE.name}: ${SITE.tagline}`, description: SITE.description, images: ["/photos/clip-1.jpg"] },
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <GooFilter />
         <SmoothScroll />
+        <HashSettle />
         <Navbar />
         <main id="main" className="flex-1">
           {children}

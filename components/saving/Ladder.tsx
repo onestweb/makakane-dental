@@ -4,7 +4,7 @@
    THE LEAST WE CAN DO, FIRST (saving-teeth page)
    ------------------------------------------------------------------
    <Ladder />  id="ladder"; each rung keeps its treatment's id so links
-   like /saving-teeth#fillings land on it.
+   like /treatments#fillings land on it.
 
    Patients say Dr Makakane works to save teeth, so the treatments are
    set out as a ladder: the smallest thing that can help at the top,
@@ -20,21 +20,22 @@
 import { useRef, useState } from "react";
 import Button from "@/components/buttons/Button";
 import { gsap, ScrollTrigger, useGsap } from "@/components/ui/motion/motion";
-import { TREATMENTS } from "@/lib/content";
+import TreatmentFacts from "@/components/ui/treatment/TreatmentFacts";
+import { EXAM_NOTE, TREATMENTS } from "@/lib/content";
 
 /* ==================================================================
    1. CONTENT
    ================================================================== */
 const RUNGS = [
-  { id: "gums", step: "Catch it early", why: "Most trouble starts at the gum line. A clean and a few habits often stop it there." },
-  { id: "fillings", step: "Fill the hole", why: "A small cavity, cleaned out and filled in the tooth's own colour. The tooth stays yours." },
-  { id: "root-canal", step: "Save the root", why: "When decay reaches the nerve, the root can often still be cleaned and kept instead of pulled." },
-  { id: "crowns", step: "Cap and protect", why: "A tooth that's cracked or heavily filled gets a crown over it, so it can keep working." },
-  { id: "extractions", step: "Only then, take it out", why: "If a tooth truly can't be saved, it comes out gently, properly numbed, with aftercare you understand." },
-  { id: "dentures", step: "Fill the gap", why: "Missing teeth replaced with a partial or full denture, fitted until it's comfortable." },
+  { id: "gums", step: "Catch it early", why: "Bleeding or tender gums are worth having looked at early, even when nothing hurts." },
+  { id: "fillings", step: "Fill the hole", why: "A cavity or a chip may be repaired with a filling." },
+  { id: "root-canal", step: "Treat the inside", why: "When the inside of a tooth is affected, the dentist assesses whether the tooth can be restored." },
+  { id: "crowns", step: "Cap and protect", why: "A cracked or heavily filled tooth may need a crown over it." },
+  { id: "extractions", step: "When it can't be restored", why: "Not every tooth can be kept. The dentist explains why, and what the alternatives are." },
+  { id: "dentures", step: "Fill the gap", why: "There is more than one way to replace missing teeth. Dentures are one of them." },
 ];
 const BY_ID = Object.fromEntries(TREATMENTS.map((t) => [t.id, t]));
-const EVERYDAY = ["check-up", "cleaning", "children", "whitening"];
+const EVERYDAY = ["check-up", "assessment", "cleaning", "children", "whitening"];
 const TOOTH = "M30 20 C30 8 45 6 52 12 C58 6 64 6 70 12 C77 6 92 8 92 20 C94 38 88 52 84 60 L80 110 C79 118 70 118 69 110 L64 72 C62 66 58 66 56 72 L51 110 C50 118 41 118 40 110 L36 60 C32 52 28 38 30 20 Z";
 
 /* ==================================================================
@@ -79,9 +80,9 @@ export default function Ladder() {
     <section ref={ref} id="ladder" aria-labelledby="ladder-h" className="py-section">
       <div className="wrap">
         <h2 id="ladder-h" className="max-w-3xl text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">
-          The least we can do comes first
+          From the smallest step to the largest
         </h2>
-        <p className="mt-5 max-w-xl text-[18px] leading-[1.7] text-muted">Read down the ladder. We start at the top, and only go lower when a tooth truly needs it.</p>
+        <p className="mt-5 max-w-xl text-[18px] leading-[1.7] text-muted">The dentist assesses whether a tooth can be restored and explains the alternatives. {EXAM_NOTE}</p>
 
         <div className="mt-16 grid gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div className="hidden lg:block">
@@ -104,9 +105,8 @@ export default function Ladder() {
                   <p className="text-[16px] font-semibold text-accent-hover">{r.step}</p>
                   <h3 className="f-head mt-1 text-[clamp(1.8rem,3vw,2.5rem)] font-normal leading-[1.1]">{t.name}</h3>
                   <p className="mt-3 max-w-lg text-[18px] leading-[1.7]">{r.why}</p>
-                  <p className="mt-3 max-w-lg text-[16px] text-muted">
-                    {t.long} Takes {t.time.toLowerCase()}.
-                  </p>
+                  <p className="mt-3 max-w-lg text-[17px] leading-[1.7] text-muted">{t.long}</p>
+                  <TreatmentFacts t={t} className="mt-6" />
                 </li>
               );
             })}
@@ -114,22 +114,23 @@ export default function Ladder() {
         </div>
 
         <div className="mt-[clamp(5rem,10vw,8rem)] rounded-[40px] bg-header-background p-8 text-white sm:p-14">
-          <h3 className="f-head text-[clamp(1.8rem,3vw,2.6rem)] font-normal">Staying off the ladder</h3>
-          <ul className="mt-8 grid gap-6 md:grid-cols-2">
+          <h3 className="f-head text-[clamp(1.8rem,3vw,2.6rem)] font-normal">Everyday care</h3>
+          <ul className="mt-8 grid gap-10 md:grid-cols-2">
             {EVERYDAY.map((id) => {
               const t = BY_ID[id];
               if (!t) return null;
               return (
                 <li key={id} id={id} className="scroll-mt-32">
                   <p className="f-head text-[22px]">{t.name}</p>
-                  <p className="mt-1.5 text-[17px] text-white/80">{t.short}</p>
+                  <p className="mt-1.5 text-[17px] text-white/80">{t.long}</p>
+                  <TreatmentFacts t={t} tone="dark" className="mt-5" />
                 </li>
               );
             })}
           </ul>
           <div className="mt-10">
-            <Button href="/book#book" variant="solid">
-              Book a check-up
+            <Button href="/#book" variant="solid">
+              Request a check-up
             </Button>
           </div>
         </div>

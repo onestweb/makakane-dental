@@ -25,7 +25,7 @@ import { useState } from "react";
    1. CONTENT
    ================================================================== */
 const TITLE = "Nervous? Breathe with us.";
-const TEXT = "A minute of slow breathing helps before any appointment. Start the circle, breathe in as it grows, hold, and breathe out as it shrinks. Tell us you're nervous when you book, and we'll go gently.";
+const TEXT = "Some people like to slow their breathing before an appointment. Start the circle, breathe in as it grows, hold, and breathe out as it shrinks. You can skip this and scroll on.";
 
 /* ==================================================================
    2. SECTION

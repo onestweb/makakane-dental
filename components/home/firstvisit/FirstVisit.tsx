@@ -28,17 +28,17 @@ import { VISIT_STEPS } from "@/lib/content";
 /* ==================================================================
    1. CONTENT
    ================================================================== */
-const TITLE = "Your first visit, gently";
+const TITLE = "Your first visit";
 const CALM = [
-  "Say you're nervous when you book. We'll give you a longer appointment.",
-  "Nothing starts until you've said what worries you.",
-  "We show you, and tell you before anything is touched.",
-  "Raise your hand any time and we stop. You're in charge.",
+  "Nervous? Say so when you request your appointment.",
+  "Ask what each instrument is for.",
+  "Ask to see it on the X-ray or in the mirror.",
+  "You can take the information home and think about it.",
 ];
 const PICS = [
   { src: "/photos/waiting.jpg", alt: "A patient waiting calmly in the chair", pos: "50% 40%" },
-  { src: "/photos/gentle-exam.jpg", alt: "The dentist talking with a patient before starting", pos: "50% 40%" },
-  { src: "/photos/mirror-check.jpg", alt: "A patient looking at her teeth in a hand mirror", pos: "60% 40%" },
+  { src: "/photos/gentle-exam.jpg", alt: "A dentist talking with a patient before starting", pos: "50% 40%" },
+  { src: "/photos/mirror-check.jpg", alt: "A patient looking at their teeth in a hand mirror", pos: "60% 40%" },
   { src: "/photos/two-dentists.jpg", alt: "Two dentists working gently together", pos: "50% 30%" },
 ];
 
@@ -102,7 +102,7 @@ export default function FirstVisit() {
         </div>
 
         <div className="mt-14 text-center">
-          <Button href="/book" size="lg">Book when you're ready</Button>
+          <Button href="/#book" size="lg">Book when you're ready</Button>
         </div>
       </div>
     </section>
