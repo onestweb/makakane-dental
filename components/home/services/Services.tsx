@@ -5,16 +5,18 @@
    ------------------------------------------------------------------
    <Services />  id="services"
 
-   An arc of arches. On wide screens the section pins and your scroll
+   An arc of arches. On every screen size the section pins and your scroll
    carries a row of arch-shaped photos sideways along a gentle curve:
    each one dips and leans as it travels, straightening as it passes
    the middle, like a slow wave. Each arch carries its treatment and
-   links to it. On phones it is a row you swipe, arches upright.
+   links to it. Under reduced motion it is a row you swipe, arches
+   upright.
    Client reference: kopp portfolio "Arc scroll" (cards follow a curved
    path, slightly rotating as you scroll horizontally).
 
    Hover grow (after Framer "Hover-Grow Carousel"): the card under the
-   pointer grows a little taller than its neighbours, and the whole
+   pointer (or, while scrolling, the one passing the middle, so phones
+   get it too) grows a little taller than its neighbours, and the whole
    section behind takes on that photo's colours, softly blurred.
 
    Sections in this file:
@@ -42,7 +44,8 @@ const ROW = [
   { id: "dentures", src: "/photos/gentle-exam.jpg", pos: "50% 40%" },
   { id: "children", src: "/photos/waiting.jpg", pos: "50% 40%" },
 ];
-const DESKTOP = "(min-width: 1024px) and (min-height: 680px)";
+// Every size (phones, tablets, desktops); reduced motion never reaches here (useGsap)
+const ALL = "(min-width: 1px)";
 
 /* ==================================================================
    2. SECTION
@@ -54,18 +57,26 @@ export default function Services() {
 
   useGsap(ref, (root) => {
     const mm = gsap.matchMedia();
-    mm.add(DESKTOP, () => {
+    mm.add(ALL, () => {
       const track = root.querySelector<HTMLElement>("[data-track]")!;
       const cards = gsap.utils.toArray<HTMLElement>("[data-card]", root);
       const dist = () => track.scrollWidth - innerWidth;
       // bend every card onto the arc according to where it is on screen
+      // the dip scales with the screen, so a phone's arc has the same shape as a desktop's
+      let last = -1;
       const bend = () => {
         const mid = innerWidth / 2;
-        cards.forEach((c) => {
+        const dip = Math.min(90, innerWidth * 0.07);
+        let near = 0;
+        let best = Infinity;
+        cards.forEach((c, i) => {
           const r = c.getBoundingClientRect();
           const dx = (r.left + r.width / 2 - mid) / mid; // -1 .. 1
-          gsap.set(c, { y: dx * dx * 90, rotate: dx * 9 });
+          gsap.set(c, { y: dx * dx * dip, rotate: dx * 9 });
+          if (Math.abs(dx) < best) { best = Math.abs(dx); near = i; }
         });
+        // the card passing the middle takes the room's colour
+        if (near !== last) { last = near; setOn(near); }
       };
       gsap.to(track, { x: () => -dist(), ease: "none", onUpdate: bend, scrollTrigger: { trigger: root.querySelector("[data-stage]"), start: "top top", end: () => `+=${dist()}`, pin: true, scrub: 0.8, invalidateOnRefresh: true, onRefresh: bend } });
       bend();
@@ -82,18 +93,18 @@ export default function Services() {
         ))}
         <div className="absolute inset-0 bg-[rgba(248,236,236,.55)]" />
       </div>
-      <div data-stage className="relative flex flex-col justify-center gap-12 py-section lg:h-svh lg:py-0">
+      <div data-stage className="relative flex flex-col justify-center gap-8 py-section motion-safe:h-svh motion-safe:py-0 motion-safe:pt-16 sm:gap-12 lg:motion-safe:pt-0">
         <div className="wrap flex flex-wrap items-end justify-between gap-4">
           <h2 id="services-h" className="text-[clamp(2.6rem,6vw,5.4rem)] leading-[0.98] tracking-[-0.015em] text-brand">
             {TITLE}
           </h2>
           <p className="max-w-sm text-[18px] text-muted">{TEXT}</p>
         </div>
-        <ul data-track className="flex snap-x snap-mandatory gap-6 overflow-x-auto px-[var(--gutter)] pb-24 lg:w-max lg:snap-none lg:overflow-visible lg:pb-28">
+        <ul data-track className="flex snap-x snap-mandatory gap-6 overflow-x-auto px-[var(--gutter)] pb-24 motion-safe:w-max motion-safe:snap-none motion-safe:overflow-visible motion-safe:pb-16 lg:motion-safe:pb-28">
           {items.map(({ id, t, src, pos }) => (
-            <li key={id} data-card className="w-[70vw] shrink-0 snap-center sm:w-[40vw] lg:w-[min(22vw,20rem)]">
+            <li key={id} data-card className="w-[70vw] shrink-0 snap-center sm:w-[40vw] motion-safe:w-[min(58vw,32svh)] sm:motion-safe:w-[min(36vw,34svh)] lg:w-[min(22vw,20rem)] lg:motion-safe:w-[min(22vw,20rem,34svh)]">
               <Link href={`/saving-teeth#${id}`} onMouseEnter={() => setOn(items.findIndex((x) => x.id === id))} onFocus={() => setOn(items.findIndex((x) => x.id === id))} className="group block text-center">
-                <span className={`relative block aspect-[3/4] origin-bottom overflow-hidden rounded-[999px_999px_32px_32px] transition-transform duration-700 ease-site ${items[on]?.id === id ? "lg:scale-[1.12]" : "lg:scale-95"}`}>
+                <span className={`relative block aspect-[3/4] origin-bottom overflow-hidden rounded-[999px_999px_32px_32px] transition-transform duration-700 ease-site ${items[on]?.id === id ? "motion-safe:scale-[1.08] lg:motion-safe:scale-[1.12]" : "motion-safe:scale-95"}`}>
                   <Image src={src} alt="" fill sizes="(min-width:1024px) 22vw, 70vw" className="object-cover transition-transform duration-1000 ease-site group-hover:scale-105" style={{ objectPosition: pos }} />
                 </span>
                 <span className="mt-5 block text-[clamp(1.4rem,2vw,1.8rem)] leading-[1.05] text-brand [font-family:var(--font-heading-face)]">{t.name}</span>
