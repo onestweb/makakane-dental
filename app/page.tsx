@@ -14,6 +14,8 @@ import Practice from "@/components/home/practice/Practice";
 import Services from "@/components/home/services/Services";
 import Why from "@/components/home/why/Why";
 import { HOME_FAQ } from "@/lib/content";
+import BeforeAfter from "@/components/samples/BeforeAfter";
+import Reviews from "@/components/samples/Reviews";
 
 export default function Home() {
   return (
@@ -22,7 +24,9 @@ export default function Home() {
       <Practice />
       <Why />
       <Services />
+      <BeforeAfter />
       <FirstVisit />
+      <Reviews />
       <Breathe />
       <QuietBooking />
       <TanaStreet />
