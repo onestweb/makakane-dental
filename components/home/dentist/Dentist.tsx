@@ -31,8 +31,8 @@ import { SITE } from "@/components/ui/site";
 /* ==================================================================
    1. CONTENT
    ================================================================== */
-const BIO = "Dr Makakane looks after patients of every age at 4 Tana Street in Doorn. Patients who were once afraid of the dentist write that she is patient, polite and gentle, and that she works hard to save teeth. Tell her what worries you; she'll explain each step before she starts."; // CONFIRM
-const FOCUS = "General dentistry, fillings and root canals, gentle extractions, and care for nervous patients."; // CONFIRM
+const BIO = "Dr Makakane sees patients at 4 Tana Street in Doorn. If the dentist makes you nervous, say so at the start, and ask for each step to be explained before it happens.";
+const FOCUS = "General dentistry. Qualifications and HPCSA registration will be added here from the practice's own records.";
 const ROOM = { src: "/photos/waiting.jpg", alt: "A patient sitting calmly in the dental chair", pos: "50% 40%" };
 
 /* ==================================================================
@@ -60,7 +60,7 @@ export default function Dentist() {
           {BIO}
         </p>
         <p data-up className="mx-auto mt-5 max-w-xl text-[17px] text-muted">
-          <span className="font-bold text-foreground">Areas of practice: </span>
+          <span className="font-bold text-foreground">Practice: </span>
           {FOCUS}
         </p>
         <div data-pic className="relative mx-auto mt-14 aspect-[4/3] w-[min(100%,40rem)] overflow-hidden rounded-[999px_999px_40px_40px]">

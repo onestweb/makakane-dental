@@ -30,9 +30,9 @@ import { gsap, useGsap } from "@/components/ui/motion/motion";
 /* ==================================================================
    1. CONTENT
    ================================================================== */
-const LINES = ["No rushing here.", "Saving teeth first."];
-const BODY = "Dr P Makakane runs a general dental practice at 4 Tana Street. Patients describe her as patient and polite, good with people who are nervous, and careful to save teeth rather than pull them. Every visit starts with a conversation, and nothing happens until you're ready.";
-const PHOTO = { src: "/photos/clip-1.jpg", alt: "A calm patient listening to her dentist", pos: "50% 30%" };
+const LINES = ["First we talk.", "Then we look."];
+const BODY = "Dr P Makakane runs a general dental practice at 4 Tana Street. A visit starts with a conversation about what brought you in and anything that makes you uneasy. After the examination, the dentist explains what was found and you decide on the next step together.";
+const PHOTO = { src: "/photos/clip-1.jpg", alt: "A calm patient listening to a dentist", pos: "50% 30%" };
 
 /* ==================================================================
    2. SECTION
@@ -59,7 +59,7 @@ export default function Practice() {
           <div data-body className="mt-12 max-w-xl">
             <ScrollWords text={BODY} className="text-[20px] leading-[1.7]" />
             <div data-up className="mt-9">
-              <Button href="/saving-teeth">See the treatments</Button>
+              <Button href="/treatments">See the treatments</Button>
             </div>
           </div>
         </div>

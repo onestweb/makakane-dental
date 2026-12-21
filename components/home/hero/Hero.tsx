@@ -33,8 +33,8 @@ import { SITE } from "@/components/ui/site";
    1. CONTENT
    ================================================================== */
 const LINES = ["Nervous?", "Take your time."];
-const TEXT = "Dr P Makakane in Doorn is known for being patient and polite, and for working to save your teeth. We go at your pace.";
-const VIDEO = { src: "/video/hero.mp4", poster: "/video/hero-poster.jpg", label: "A calm patient listening to her dentist" };
+const TEXT = "Dr P Makakane sees patients at 4 Tana Street in Doorn. Tell us what worries you, and start with a conversation.";
+const VIDEO = { src: "/video/hero.mp4", poster: "/video/hero-poster.jpg", label: "A calm patient listening to a dentist" };
 
 /* ==================================================================
    2. SECTION
@@ -74,8 +74,8 @@ export default function Hero() {
             {TEXT}
           </p>
           <div data-up className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-4">
-            <Button href="/book" size="lg">
-              Book gently
+            <Button href="/#book" size="lg">
+              Book an Appointment
             </Button>
             <a href={`tel:${SITE.phone.tel}`} className="py-2 text-[17px] font-semibold underline decoration-[#f2a7b5] decoration-2 underline-offset-[6px]">
               {SITE.phone.display}

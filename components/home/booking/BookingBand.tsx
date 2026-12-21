@@ -19,14 +19,14 @@ import Image from "next/image";
 import { useRef } from "react";
 import Button from "@/components/buttons/Button";
 import { gsap, useGsap } from "@/components/ui/motion/motion";
-import { SITE, whatsappHref } from "@/components/ui/site";
+import { CTA, SITE } from "@/components/ui/site";
 
 type Props = { title?: string; text?: string; photo?: { src: string; alt: string; pos?: string } };
 
 export default function BookingBand({
   title = "Whenever you're ready.",
-  text = "Call, WhatsApp or send a request. Tell us if you're nervous, and we'll make the first visit an easy one.",
-  photo = { src: "/photos/clip-1.jpg", alt: "A calm patient with her dentist", pos: "50% 30%" },
+  text = "Send a request or call the practice. If visits make you nervous, tell us, so we know before you arrive.",
+  photo = { src: "/photos/clip-1.jpg", alt: "A calm patient with a dentist", pos: "50% 30%" },
 }: Props) {
   const ref = useRef<HTMLElement | null>(null);
 
@@ -48,11 +48,11 @@ export default function BookingBand({
           {text}
         </p>
         <div data-up className="mt-10 flex flex-wrap justify-center gap-x-2 gap-y-4">
-          <Button href={`tel:${SITE.phone.tel}`} size="lg">
+          <Button href={CTA.href} size="lg">
+              {CTA.label}
+            </Button>
+            <Button href={`tel:${SITE.phone.tel}`} variant="light" size="lg">
             Call {SITE.phone.display}
-          </Button>
-          <Button href={whatsappHref("Hi Dr Makakane, I'd like to book a visit.")} external variant="light" size="lg">
-            WhatsApp us
           </Button>
         </div>
       </div>

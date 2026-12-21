@@ -1,27 +1,32 @@
-/* Home page: the sections in order (components/home/<name>/).
-   Breathing comes straight after the hero: the practice's story is
-   calm. The hours, map and questions live on /book and /calm.
-   Navbar, footer, assistant and smooth scrolling come from app/layout.tsx. */
+/* Home page: the sections in order (components/home/<name>/), then the
+   booking form (#book), the address, hours and map (#find-us) and the
+   common questions. Navbar, footer, assistant and smooth scrolling
+   come from app/layout.tsx. */
 
-import Breathe from "@/components/home/breathe/Breathe";
+import QuietBooking from "@/components/book/QuietBooking";
+import TanaStreet from "@/components/book/TanaStreet";
+import SoftAnswers from "@/components/calm/SoftAnswers";
 import BookingBand from "@/components/home/booking/BookingBand";
-import Dentist from "@/components/home/dentist/Dentist";
+import Breathe from "@/components/home/breathe/Breathe";
 import FirstVisit from "@/components/home/firstvisit/FirstVisit";
 import Hero from "@/components/home/hero/Hero";
 import Practice from "@/components/home/practice/Practice";
 import Services from "@/components/home/services/Services";
 import Why from "@/components/home/why/Why";
+import { HOME_FAQ } from "@/lib/content";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <Breathe />
-      <Why />
       <Practice />
-      <Dentist />
+      <Why />
       <Services />
       <FirstVisit />
+      <Breathe />
+      <QuietBooking />
+      <TanaStreet />
+      <SoftAnswers id="questions" title="Common questions" items={HOME_FAQ} />
       <BookingBand />
     </>
   );

@@ -9,7 +9,7 @@
    A large rose button invites the visitor to try their stop signal;
    pressing it (or pressing and holding on a phone) makes the room go
    quiet on screen: the photograph dims, the instruments "stop", and
-   the line "Everything stops. Take your time." fades in. Pressing
+   the line "Pause. Take your time." fades in. Pressing
    again carries on. Beside it, the other things you can ask for,
    revealed slowly one by one.
 
@@ -25,11 +25,11 @@ import { gsap, useGsap } from "@/components/ui/motion/motion";
    1. CONTENT
    ================================================================== */
 const ASK = [
-  { t: "A first visit that's only a talk", d: "No instruments, no treatment. Just a chat about what worries you." }, // CONFIRM
-  { t: "Every step said out loud", d: "What's next and what it will feel like, before it happens." }, // CONFIRM
-  { t: "Numbing checked before starting", d: "Nothing begins until you say the area feels numb." }, // CONFIRM
-  { t: "Breaks whenever you need them", d: "Close your mouth, sit up, breathe. Then carry on." }, // CONFIRM
-  { t: "Your own music", d: "Bring headphones if sound bothers you." }, // CONFIRM
+  { t: "A conversation first", d: "Ask whether your first appointment can start with a talk about what worries you." },
+  { t: "Each step said out loud", d: "What comes next, and what you may feel." },
+  { t: "How discomfort is managed", d: "Ask about numbing, and say so if you still feel something." },
+  { t: "A break", d: "Close your mouth, sit up and breathe for a moment." },
+  { t: "Your own music", d: "Ask if you can bring headphones, if the sounds bother you." },
 ];
 
 /* ==================================================================
@@ -48,14 +48,14 @@ export default function StopSignal() {
       <div className="wrap grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
         <div>
           <h2 id="stop-h" className="text-[clamp(2.3rem,4.6vw,4rem)] font-normal leading-[1.05]">
-            Raise a hand, it all stops
+            Agree a stop signal
           </h2>
-          <p className="mt-5 max-w-md text-[18px] leading-[1.7] text-muted">Agree a stop signal before anything starts. Try it here.</p>
+          <p className="mt-5 max-w-md text-[18px] leading-[1.7] text-muted">You and the dentist can agree on a sign, such as a raised hand, that means &ldquo;please pause&rdquo;. Try it here.</p>
           <div className="relative mt-10 overflow-hidden rounded-[40px]">
             <Photo src="/photos/gentle-exam.jpg" alt="A dentist gently examining a patient in the chair" position="50% 35%" reveal={false} rounded={false} className={`aspect-[4/3] transition-[filter] duration-[1600ms] ${stopped ? "brightness-[0.35] saturate-50" : ""}`} sizes="(min-width:1024px) 40vw, 100vw" />
             <p aria-live="polite" className={`absolute inset-x-0 bottom-0 p-8 text-white transition-opacity duration-[1400ms] ${stopped ? "opacity-100" : "opacity-0"}`}>
-              <span className="f-head block text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.1]">Everything stops.</span>
-              <span className="mt-2 block text-[17px]">Take your time. We carry on when you&rsquo;re ready.</span>
+              <span className="f-head block text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.1]">Pause.</span>
+              <span className="mt-2 block text-[17px]">Take your time. Carry on when you&rsquo;re ready.</span>
             </p>
           </div>
           <button type="button" aria-pressed={stopped} onClick={() => setStopped((s) => !s)} className={`mt-6 flex min-h-16 items-center gap-4 rounded-control px-7 text-[18px] font-semibold transition-colors duration-700 ${stopped ? "bg-brand text-white" : "bg-accent text-foreground hover:bg-accent-hover"}`}>
