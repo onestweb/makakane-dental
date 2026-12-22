@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* side: wide screens lying down (laptops, tablets and phones on their side) */
+@custom-variant side (@media (orientation: landscape) and (min-width: 640px));
+
 /* Dr P Makakane Dental. Brand source: the crown over a rose root. Pine (#1F4D45) becomes --brand, rose (#D4878F) --accent, flamingo (#F2A7B5) the button, rose-mist (#F8ECEC) the soft surface. Round, unhurried shapes. */
 :root {
   --on-dark: #f2a7b5; /* the light accent used on dark grounds */
