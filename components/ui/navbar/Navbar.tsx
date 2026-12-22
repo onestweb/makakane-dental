@@ -8,7 +8,8 @@
    One bar (the top strip was removed at the client's request): the
    logo, plain links in the body font with a sage dot
    under the current one, and "Book Appointment". See-through over the
-   teal hero on every page, solid white once the hero has scrolled
+   hero on every page (white ink on the pine heroes, dark ink on the
+   pink home hero), solid white once the hero has scrolled
    away. The phone number lives in the hero, the phone menu and the
    footer.
 
@@ -21,6 +22,7 @@
    ================================================================== */
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Button from "@/components/buttons/Button";
 import { Logo } from "@/components/ui/brand/Logo";
 import { CTA, NAV_LINKS, SITE } from "@/components/ui/site";
@@ -30,16 +32,18 @@ import { useNavbar } from "./useNavbar";
    1. NAVBAR
    ================================================================== */
 export default function Navbar() {
+  const home = usePathname() === "/";
   const nav = useNavbar({ transparentOverHero: true, compactAt: 40, hideOnScroll: true });
   const clear = nav.overHero && !nav.menuOpen;
+  const light = clear && !home; // the home hero is pink, so the bar keeps its dark ink there
 
   return (
     <>
       <header className={`fixed inset-x-0 top-0 z-50 transition-transform duration-500 ease-site ${nav.hidden ? "-translate-y-full" : ""}`}>
-        <div className={`transition-colors duration-500 ease-site ${clear ? "bg-transparent text-white" : "bg-white text-foreground"} ${nav.menuOpen ? "!bg-transparent !text-white" : ""}`}>
+        <div className={`transition-colors duration-500 ease-site ${clear ? `bg-transparent ${light ? "text-white" : "text-foreground"}` : "bg-white text-foreground"} ${nav.menuOpen ? "!bg-transparent !text-white" : ""}`}>
           <nav aria-label="Main" className="wrap flex h-20 items-center justify-between gap-6">
             <Link href="/" onClick={(e) => nav.go(e, "/")} className="relative z-10 inline-flex min-h-12 items-center text-[30px] leading-none" aria-label="Dr P Makakane Dental, home">
-              <Logo tone={clear || nav.menuOpen ? "light" : "dark"} />
+              <Logo tone={light || nav.menuOpen ? "light" : "dark"} />
             </Link>
             <ul className="hidden items-center gap-8 lg:flex">
               {NAV_LINKS.map((l) => (
@@ -53,7 +57,7 @@ export default function Navbar() {
             </ul>
             <div className="relative z-10 flex items-center gap-3">
               <div className="hidden sm:block">
-                <Button href={CTA.href} variant={clear ? "light" : "solid"}>
+                <Button href={CTA.href} variant={light ? "light" : clear ? "sage" : "solid"}>
                   {CTA.label}
                 </Button>
               </div>
@@ -62,7 +66,7 @@ export default function Navbar() {
                 onClick={nav.toggleMenu}
                 aria-expanded={nav.menuOpen}
                 aria-controls="overlay"
-                className={`min-h-12 rounded-control px-4 text-[15px] font-semibold lg:hidden ${clear || nav.menuOpen ? "bg-white/15" : "bg-surface"}`}
+                className={`min-h-12 rounded-control px-4 text-[15px] font-semibold lg:hidden ${light || nav.menuOpen ? "bg-white/15" : "bg-surface"}`}
               >
                 {nav.menuOpen ? "Close" : "Menu"}
               </button>

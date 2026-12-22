@@ -5,13 +5,14 @@
    ------------------------------------------------------------------
    <BeforeAfter />  id="before-after"
 
-   An arch rises over the before picture and the after picture comes up
-   inside it. Scroll or slide to open it. Drawn illustrations, not
-   patients (lib/samples.ts).
+   One wide arch in the middle of the page. Drag the divider to compare. Real cases from
+   published dental articles, not patients of this practice
+   (lib/samples.ts).
    ================================================================== */
 
 import { useState } from "react";
 import Compare from "@/components/ui/compare/Compare";
+import Credit from "@/components/ui/compare/Credit";
 import { CASES } from "@/lib/samples";
 
 export default function BeforeAfter({ start = 0 }: { start?: number }) {
@@ -32,9 +33,9 @@ export default function BeforeAfter({ start = 0 }: { start?: number }) {
             </li>
           ))}
         </ul>
-        <Compare key={CASES[on].id} item={CASES[on]} reveal="arch" rest={48} tag="!hidden" className="mx-auto mt-10 aspect-[4/3] max-w-5xl rounded-[999px_999px_40px_40px] sm:aspect-[13/7]" />
-        <p className="mx-auto mt-8 max-w-xl text-[18px] leading-[1.6]">{CASES[on].text} Slide across the picture and the arch opens on the after.</p>
-        <p className="mt-2 text-[14px] text-muted">Sample illustration, not a patient.</p>
+        <Compare key={CASES[on].id} item={CASES[on]} tag="bottom-4 sm:bottom-6" className="mx-auto mt-10 aspect-[4/3] max-w-5xl rounded-[50%_50%_40px_40px/38%_38%_40px_40px] sm:aspect-[13/7]" />
+        <p className="mx-auto mt-8 max-w-xl text-[18px] leading-[1.6]">{CASES[on].text}</p>
+        <Credit item={CASES[on]} className="mt-2 text-muted" />
       </div>
     </section>
   );

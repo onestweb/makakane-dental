@@ -46,7 +46,18 @@ Don't add prices, qualifications, treatment times or promises (pain-free, best,
 affordable, same-day, no waiting, all medical aids) unless the practice has confirmed them.
 Appointments are requests until reception confirms a time.
 
+## Home hero photo
+
+`public/photos/hero-portrait.webp` is Pexels 4584638 (https://www.pexels.com/photo/mature-woman-smiling-and-looking-up-4584638/),
+cut out of its pink background. A stock photo, not a patient.
+
 ## Sample pictures
 
 The portraits in `public/samples` are free Pexels stock photos (19596247, 32115962, 5234519). The before-and-after
-pictures there are drawn illustrations, not photos of patients.
+photos there show real treatments from published dental cases, not patients of this practice. They were cropped and
+lined up, nothing else was changed. All four are under the CC BY 4.0 licence, so keep the credit line on the page:
+
+- `clean`: Ghodpage et al., Cureus, https://doi.org/10.7759/cureus.119182
+- `white`: Mehra et al., Cureus, https://doi.org/10.7759/cureus.119724
+- `chip`: Liu et al., Clinical Case Reports, https://doi.org/10.1002/ccr3.73783
+- `gap`: Rathod et al., Cureus, https://doi.org/10.7759/cureus.114175
