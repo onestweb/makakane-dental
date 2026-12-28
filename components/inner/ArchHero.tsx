@@ -5,8 +5,7 @@
    ------------------------------------------------------------------
    <ArchHero title="..." text="..." photo={...} />
 
-   Makakane's shape is the arch (the crown in the mark, the photos on
-   the home page), and its pace is slow. Every inner page opens on pine
+   Makakane's shape is the arch (the photos on the home page), and its pace is slow. Every inner page opens on indigo
    with the title in Gloock on the left and a tall arch window of
    photograph on the right. The arch rises out of the page on load and
    then the photograph inside it breathes, very slowly, four seconds in

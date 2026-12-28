@@ -5,9 +5,9 @@
    ------------------------------------------------------------------
    Rendered once in app/layout.tsx.
 
-   A calm teal-mist close: columns for the practice, links, contact
+   A calm indigo close: columns for the practice, links, contact
    and hours on top, then the wordmark set across the full width of
-   the page (the tooth standing in for the N), and a bottom row with
+   the page beside the practice's tooth, and a bottom row with
    privacy, copyright, the studio credit and "Back to top".
 
    Sections in this file:
@@ -46,16 +46,24 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div>
             <p className="max-w-xs text-[18px]">{ABOUT}</p>
-            <a href={`tel:${SITE.phone.tel}`} className="f-head mt-6 block text-[34px] font-semibold text-[#f2a7b5]">
+            <a href={`tel:${SITE.phone.tel}`} className="f-head mt-6 block text-[34px] font-semibold text-[#a9d5f3]">
               {SITE.phone.display}
             </a>
+            <a href={`tel:${SITE.phone2.tel}`} className="tnum inline-block py-2 text-[17px] hover:text-[#a9d5f3]">
+              or {SITE.phone2.display}
+            </a>
+            <p className="tnum mt-5 text-[15px] text-white/70">
+              {SITE.dentist.name}, {SITE.dentist.qualification}
+              <br />
+              Practice number {SITE.dentist.practiceNo}
+            </p>
           </div>
           <nav aria-label="Footer">
             <p className="font-semibold">Explore</p>
             <ul className="mt-3 grid gap-2 text-[16px]">
               {FOOTER_LINKS.map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} onClick={(e) => onSectionClick(e, l.href, pathname, router)} className="hover:text-[#f2a7b5] hover:underline hover:decoration-[#f2a7b5] hover:decoration-2 hover:underline-offset-4">
+                  <Link href={l.href} onClick={(e) => onSectionClick(e, l.href, pathname, router)} className="hover:text-[#a9d5f3] hover:underline hover:decoration-[#a9d5f3] hover:decoration-2 hover:underline-offset-4">
                     {l.label}
                   </Link>
                 </li>
@@ -68,12 +76,12 @@ export default function Footer() {
               <span>
                 {SITE.street}
                 <br />
-                {SITE.streetLine2}, {SITE.town}
+                {SITE.streetLine2}, {SITE.town}, {SITE.postal}
               </span>
-              <a href={`mailto:${SITE.email}`} className="break-all hover:text-[#f2a7b5]">
+              <a href={`mailto:${SITE.email}`} className="hover:text-[#a9d5f3]">
                 {SITE.email}
               </a>
-              <a href={SITE.maps} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#f2a7b5] underline decoration-[#f2a7b5] decoration-2 underline-offset-4">
+              <a href={SITE.maps} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#a9d5f3] underline decoration-[#a9d5f3] decoration-2 underline-offset-4">
                 Directions
               </a>
             </address>
@@ -90,7 +98,7 @@ export default function Footer() {
             </dl>
           </div>
         </div>
-        <p aria-hidden="true" className="mt-16 text-[clamp(3.4rem,12vw,12rem)] leading-[0.9]">
+        <p aria-hidden="true" className="mt-16 text-[clamp(2.7rem,12vw,11rem)] leading-[0.9]">
           <Logo tone="light" />
         </p>
         <div className="flex flex-col gap-4 py-8 text-[14px] text-white/70 sm:flex-row sm:items-center sm:justify-between">

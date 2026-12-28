@@ -6,14 +6,14 @@
    Rendered once in app/layout.tsx.
 
    One bar (the top strip was removed at the client's request): the
-   logo, plain links in the body font with a sage dot
+   logo, plain links in the body font with a blue dot
    under the current one, and "Book Appointment". See-through over the
-   hero on every page (white ink on the pine heroes, dark ink on the
-   pink home hero), solid white once the hero has scrolled
+   hero on every page (white ink on the indigo heroes, dark ink on the
+   sky-blue home hero), solid white once the hero has scrolled
    away. The phone number lives in the hero, the phone menu and the
    footer.
 
-   Phone: a full-screen teal overlay; the links come in line by line
+   Phone: a full-screen indigo overlay; the links come in line by line
    from behind a mask, with the phone number and address at the foot.
 
    Sections in this file:
@@ -35,7 +35,7 @@ export default function Navbar() {
   const home = usePathname() === "/";
   const nav = useNavbar({ transparentOverHero: true, compactAt: 40, hideOnScroll: true });
   const clear = nav.overHero && !nav.menuOpen;
-  const light = clear && !home; // the home hero is pink, so the bar keeps its dark ink there
+  const light = clear && !home; // the home hero is light, so the bar keeps its dark ink there
 
   return (
     <>
@@ -112,7 +112,7 @@ function Overlay({ open, go, current }: { open: boolean; go: ReturnType<typeof u
           {SITE.phone.display}
         </a>
         <p className="text-white/70">{SITE.addressLine}</p>
-        <Button href={CTA.href} variant="sage" size="lg" className="justify-between">
+        <Button href={CTA.href} variant="solid" size="lg" className="justify-between">
           {CTA.label}
         </Button>
       </div>

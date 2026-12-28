@@ -47,7 +47,7 @@ export default function NotFound() {
         </div>
         <div className="relative">
           <Photo src="/photos/waiting.jpg" alt="A dental treatment room" position="40% 50%" className="aspect-[4/5]" sizes="(min-width:768px) 35vw, 100vw" />
-          <Mark className="absolute -bottom-6 -left-4 h-32 w-auto md:h-40" line="#ffffff" diag="var(--on-dark)" heavy />
+          <Mark className="absolute -bottom-6 -left-4 h-32 w-auto md:h-40" line="#ffffff" diag="var(--on-dark)" />
         </div>
       </div>
     </Reveal>

@@ -6,10 +6,10 @@
    <BookingBand />
    <BookingBand title="..." text="..." photo={...} />
 
-   The pine close with a parallax under it. The invitation sits large
-   and centred on the pine ground, with an arch-shaped photo rising
+   The indigo close with a parallax under it. The invitation sits large
+   and centred on the indigo ground, with an arch-shaped photo rising
    slowly behind the words as you scroll, and the footer seems to come
-   out from underneath in the same pine (parallax) instead of starting
+   out from underneath in the same indigo (parallax) instead of starting
    a new block.
    Client reference: kopp footers "Parallax footer" (the footer comes
    out from under, in the exact same colour).

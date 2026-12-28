@@ -6,7 +6,7 @@
    <StopSignal />  id="stop-signal"
 
    The one thing nervous patients most want to know: you can stop it.
-   A large rose button invites the visitor to try their stop signal;
+   A large blue button invites the visitor to try their stop signal;
    pressing it (or pressing and holding on a phone) makes the room go
    quiet on screen: the photograph dims, the instruments "stop", and
    the line "Pause. Take your time." fades in. Pressing

@@ -12,7 +12,7 @@
    Client references: kopp "Scroll animations"; Lazman Studio
    editorial layouts.
 
-   The photo sits under a pink film you brush away with the pointer
+   The photo sits under a light blue film you brush away with the pointer
    (after Framer "Hero Image Reveal"), and the paragraph lights up
    word by word as it scrolls (after "Reveal Text On Scroll").
 
@@ -64,7 +64,7 @@ export default function Practice() {
           </div>
         </div>
         <figure>
-          <BrushReveal src={PHOTO.src} alt={PHOTO.alt} pos={PHOTO.pos} className="mx-auto aspect-[3/4] w-[min(100%,26rem)] rounded-[999px_999px_40px_40px]" cover="#f2c4cb" dots="#1f4d45" />
+          <BrushReveal src={PHOTO.src} alt={PHOTO.alt} pos={PHOTO.pos} className="mx-auto aspect-[3/4] w-[min(100%,26rem)] rounded-[999px_999px_40px_40px]" cover="#c3e0f5" dots="#262262" />
           <figcaption className="mt-4 text-center text-[16px] text-muted">Move over the photo to brush it clean.</figcaption>
         </figure>
       </div>

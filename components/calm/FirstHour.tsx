@@ -6,7 +6,7 @@
    <FirstHour />  id="first-hour"
 
    The first appointment in four moments, so nothing is a surprise. On
-   desktop a large rose arc on the left fills as the visitor scrolls
+   desktop a large blue arc on the left fills as the visitor scrolls
    through the moments on the right, with the moment's name in the
    middle of the arc; on phones the name sits in a circle beside each
    one. Motion is slow on purpose.
@@ -62,7 +62,7 @@ export default function FirstHour() {
           <div className="hidden lg:block">
             <div className="sticky top-36">
               <svg viewBox="0 0 200 110" className="w-full max-w-md" aria-hidden="true">
-                <path d={`M10 100 A${R} ${R} 0 0 1 190 100`} fill="none" stroke="#ecd9d9" strokeWidth="14" strokeLinecap="round" />
+                <path d={`M10 100 A${R} ${R} 0 0 1 190 100`} fill="none" stroke="#d5e1ee" strokeWidth="14" strokeLinecap="round" />
                 <path data-arc d={`M10 100 A${R} ${R} 0 0 1 190 100`} fill="none" stroke="var(--accent)" strokeWidth="14" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C} />
               </svg>
               <p data-min className="f-head -mt-20 text-center text-[clamp(2.4rem,4vw,3.6rem)] text-brand max-w-md">

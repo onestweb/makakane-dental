@@ -56,7 +56,7 @@ export default function Why() {
         <ul className="mt-10 grid gap-[clamp(1.6rem,3.5vw,3rem)]">
           {WORDS.map((w, i) => (
             <li key={w.word} data-word className={`origin-center ${i % 2 ? "lg:text-right" : ""}`}>
-              <p className={`text-[clamp(3rem,9vw,8.4rem)] leading-[0.95] tracking-[-0.02em] ${i % 2 ? "text-[#b25d67]" : "text-brand"}`} style={{ fontFamily: "var(--font-heading-face)" }}>
+              <p className={`text-[clamp(3rem,9vw,8.4rem)] leading-[0.95] tracking-[-0.02em] ${i % 2 ? "text-[#1f6fb5]" : "text-brand"}`} style={{ fontFamily: "var(--font-heading-face)" }}>
                 {w.word}
               </p>
               <p className={`mt-3 max-w-md text-[18px] text-muted ${i % 2 ? "lg:ml-auto" : ""}`}>{w.line}</p>

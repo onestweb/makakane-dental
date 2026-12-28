@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: { type: "website", locale: "en_ZA", siteName: SITE.name, title: `${SITE.name}: ${SITE.tagline}`, description: SITE.description, images: ["/photos/clip-1.jpg"] },
 };
 
-export const viewport: Viewport = { themeColor: "#1f4d45" };
+export const viewport: Viewport = { themeColor: "#262262" };
 
 /* Every page: smooth scroll, navbar, the page in <main>, footer and the
    Ask button (instant answers, with the hand-off to WhatsApp). */
