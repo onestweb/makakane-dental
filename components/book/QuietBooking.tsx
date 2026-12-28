@@ -8,7 +8,7 @@
 
    A booking form that asks how you feel before it asks for your
    number. First a slider from "I'm fine" to "I haven't been in years",
-   whose words and colour change as it moves (pine to rose); then the
+   whose words and colour change as it moves (lilac to sky blue); then the
    things that would help (a talk-only first visit, the first slot of
    the day, a longer appointment). Then the usual details: name,
    number, preferred day, reply method and consent. Sending opens
@@ -90,7 +90,7 @@ export default function QuietBooking() {
           </div>
         ) : (
           <form onSubmit={onSubmit} noValidate className="mt-12 grid gap-6">
-            <div className="rounded-[40px] p-8 transition-colors duration-1000 sm:p-12" style={{ background: `color-mix(in oklch, #f2a7b5 ${Math.round(mix * 70)}%, #e6efed)` }}>
+            <div className="rounded-[40px] p-8 transition-colors duration-1000 sm:p-12" style={{ background: `color-mix(in oklch, #a9d5f3 ${Math.round(mix * 70)}%, #e8e7f5)` }}>
               <label htmlFor="feel" className="f-head block text-[clamp(1.7rem,3.2vw,2.8rem)] leading-[1.15]" aria-live="polite">
                 {FEEL[feel]}
               </label>

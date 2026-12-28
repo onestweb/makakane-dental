@@ -32,10 +32,10 @@ type Props = {
 };
 
 const V = {
-  solid: { fill: "#f2a7b5", ink: "text-brand" },
-  sage: { fill: "#1f4d45", ink: "text-white" },
+  solid: { fill: "#a9d5f3", ink: "text-brand" },
+  sage: { fill: "#262262", ink: "text-white" },
   light: { fill: "#ffffff", ink: "text-brand" },
-  ghost: { fill: "#f8ecec", ink: "text-brand" },
+  ghost: { fill: "#eaf2fa", ink: "text-brand" },
 };
 
 export function buttonClasses(variant: Props["variant"] = "solid", size: Props["size"] = "md") {

@@ -3,9 +3,9 @@
 /* ==================================================================
    BRUSH REVEAL (after Framer "Hero Image Reveal", brush mode)
    ------------------------------------------------------------------
-   <BrushReveal src alt pos className cover="#f8ecec" />
+   <BrushReveal src alt pos className cover="#eaf2fa" />
 
-   A photo hidden under a soft pink film. Moving a mouse over it
+   A photo hidden under a soft light blue film. Moving a mouse over it
    brushes the film away in round strokes, like brushing a tooth
    clean; once most of it is gone the rest melts away. On touch
    screens, or for anyone who would rather not, the "Brush it clean"
@@ -19,7 +19,7 @@ import { useEffect, useRef, useState } from "react";
 
 type Props = { src: string; alt: string; pos?: string; className?: string; cover?: string; dots?: string };
 
-export default function BrushReveal({ src, alt, pos = "50% 50%", className = "", cover = "#f8ecec", dots = "#d4878f" }: Props) {
+export default function BrushReveal({ src, alt, pos = "50% 50%", className = "", cover = "#eaf2fa", dots = "#4aa3dd" }: Props) {
   const cv = useRef<HTMLCanvasElement | null>(null);
   const [done, setDone] = useState(false);
   const [film, setFilm] = useState(true);

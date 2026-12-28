@@ -13,7 +13,7 @@ import Reveal from "@/components/ui/reveal/Reveal";
 const TITLE = "A conversation before anything else";
 const TEXT = "Dr P Makakane runs a general dental practice at 4 Tana Street, Doorn. Many people feel uneasy about dental visits, so this is what you can ask for and expect.";
 const ARCHES = [
-  { title: "Say it early", text: "Tell reception or the dentist that you are nervous. It is easier to plan a visit around something we know.", tone: "bg-[#f2c4cb] text-foreground" },
+  { title: "Say it early", text: "Tell reception or the dentist that you are nervous. It is easier to plan a visit around something we know.", tone: "bg-[#c3e0f5] text-foreground" },
   { title: "Ask about the steps", text: "Ask what will happen, what it may feel like and what the alternatives are, before you agree to anything.", tone: "bg-surface text-foreground" },
   { title: "Take your time", text: "You can go home, think about the options and costs, and come back with more questions.", tone: "bg-header-background text-white" },
 ];

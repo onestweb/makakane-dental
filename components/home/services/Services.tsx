@@ -91,7 +91,7 @@ export default function Services() {
         {items.map(({ id, src }, i) => (
           <Image key={id} src={src} alt="" fill sizes="40vw" className={`scale-125 object-cover blur-3xl transition-opacity duration-1000 ease-site ${on === i ? "opacity-60" : "opacity-0"}`} />
         ))}
-        <div className="absolute inset-0 bg-[rgba(248,236,236,.55)]" />
+        <div className="absolute inset-0 bg-[rgba(234,242,250,.55)]" />
       </div>
       <div data-stage className="relative flex flex-col justify-center gap-8 py-section motion-safe:h-svh motion-safe:py-0 motion-safe:pt-16 sm:gap-12 lg:motion-safe:pt-0">
         <div className="wrap flex flex-wrap items-end justify-between gap-4">

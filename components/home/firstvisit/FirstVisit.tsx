@@ -9,7 +9,7 @@
    first visit stand side by side as tall arched slats of photo; the
    open one widens to show its step, what happens and the promise that
    goes with it, while the others stay narrow with their titles turned
-   on the side. A rail of four stops runs underneath; its pink bead
+   on the side. A rail of four stops runs underneath; its blue bead
    slides to the open step. Tap a slat or a stop, or use the arrow
    keys. It turns to the next step on its own every seven seconds
    until someone chooses. On phones the slats become a column.
@@ -75,14 +75,14 @@ export default function FirstVisit() {
               <li key={s.title} data-slat className={`relative overflow-hidden rounded-[999px_999px_40px_40px] transition-[flex-grow] duration-[900ms] ease-site max-md:rounded-[40px] ${open ? "md:flex-[4]" : "md:flex-1"}`}>
                 <button type="button" onClick={() => pick(i)} aria-expanded={open} className="relative block size-full min-h-24 text-left text-white max-md:min-h-0">
                   <Image src={PICS[i].src} alt={PICS[i].alt} fill sizes="(min-width:768px) 50vw, 100vw" className={`object-cover transition-transform duration-[1200ms] ease-site ${open ? "scale-100" : "scale-125"}`} style={{ objectPosition: PICS[i].pos }} />
-                  <span className={`absolute inset-0 transition-colors duration-700 ${open ? "bg-[rgba(31,77,69,.45)]" : "bg-[rgba(31,77,69,.7)]"}`} />
+                  <span className={`absolute inset-0 transition-colors duration-700 ${open ? "bg-[rgba(38,34,98,.45)]" : "bg-[rgba(38,34,98,.7)]"}`} />
                   <span className={`absolute bottom-6 left-1/2 hidden -translate-x-1/2 whitespace-nowrap text-[20px] [writing-mode:vertical-rl] rotate-180 transition-opacity duration-500 md:block ${open ? "opacity-0" : "opacity-100"}`} style={{ fontFamily: "var(--font-heading-face)" }}>
                     {s.title}
                   </span>
                   <span className={`relative flex size-full flex-col justify-end p-7 transition-opacity duration-700 sm:p-10 ${open ? "opacity-100 delay-300" : "max-md:opacity-100 md:opacity-0"}`}>
                     <span className="block text-[clamp(1.8rem,3vw,2.8rem)] leading-[1.05]" style={{ fontFamily: "var(--font-heading-face)" }}>{s.title}</span>
                     <span className={`mt-3 max-w-md text-[17px] leading-[1.6] text-white/90 ${open ? "" : "max-md:hidden"}`}>{s.text}</span>
-                    <span className={`mt-4 max-w-md text-[16px] font-bold text-[#f2a7b5] ${open ? "" : "max-md:hidden"}`}>{CALM[i]}</span>
+                    <span className={`mt-4 max-w-md text-[16px] font-bold text-[#a9d5f3] ${open ? "" : "max-md:hidden"}`}>{CALM[i]}</span>
                   </span>
                 </button>
               </li>

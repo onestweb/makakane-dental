@@ -5,9 +5,9 @@
    ------------------------------------------------------------------
    <SoftAnswers id="..." title="..." items={[{ q, a }]} />
 
-   Questions as rose pills in a loose, wrapping cloud, sized to their
-   words. Choosing one opens its answer below the cloud in a pine arch,
-   fading in slowly; the chosen pill turns pine. Calm, readable, no
+   Questions as pale pills in a loose, wrapping cloud, sized to their
+   words. Choosing one opens its answer below the cloud in a indigo arch,
+   fading in slowly; the chosen pill turns indigo. Calm, readable, no
    accordion chevrons.
    ================================================================== */
 

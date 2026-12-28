@@ -4,8 +4,8 @@
    ASK + WHATSAPP (Dr P Makakane)
    ------------------------------------------------------------------
    The button is the site's tall arched window. Two soft rings breathe
-   slowly behind it, and the view inside fades from the crown and rose
-   root to WhatsApp. Nothing jumps, because calm is this practice's idea.
+   slowly behind it, and the view inside fades from the tooth
+   to WhatsApp. Nothing jumps, because calm is this practice's idea.
 
    The logic is in AskWidget.tsx, the answers in answers.ts and the
    look in ask.css (THEME). Only the words and the button live here.
@@ -22,7 +22,7 @@ function Launcher({ lang }: { lang: AskLang }) {
       <span className="mk-ring two" />
       <span className="mk-arch">
         <span className="mk-view">
-          <Mark heavy line="#ffffff" diag="#f2a7b5" />
+          <Mark line="#ffffff" diag="#a9d5f3" />
           <b>{lang === "af" ? "Vra ons" : "Ask us"}</b>
         </span>
         <span className="mk-view wa">

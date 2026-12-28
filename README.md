@@ -27,11 +27,17 @@ There is no CRM: the request form and the assistant hand off to WhatsApp. Typed 
 - `lib/content.ts`: treatments, visit steps and questions
 - `lib/samples.ts`: sample reviews, team and before-and-after entries (sections in `components/samples/`)
 
+## Brand and practice details
+
+The logo, colours, qualification, practice number, both phone numbers, email and address come from the
+practice's business card. The logo in `components/ui/brand/Logo.tsx` (and `app/icon.svg`) was redrawn by hand
+from a photo of that card, so ask the practice for the original file.
+
 ## Confirm before launch (search the code for `CONFIRM`)
 
 - WhatsApp number
-- Email address, opening hours and public holidays
-- Dentist's full name, qualifications, HPCSA registration and a real portrait
+- Opening hours and public holidays
+- Dentist's full first name, HPCSA registration and a real portrait
 - Which treatments are offered, medical aids and ways to pay
 - Real photos (the current ones are stock photos)
 - Real reviews, team members and before-and-after photos, each with written permission, in place of
@@ -49,7 +55,7 @@ Appointments are requests until reception confirms a time.
 ## Home hero photo
 
 `public/photos/hero-portrait.webp` is Pexels 4584638 (https://www.pexels.com/photo/mature-woman-smiling-and-looking-up-4584638/),
-cut out of its pink background. A stock photo, not a patient.
+cut out of its pink background, with the pink left in the loose hair turned blue to suit the hero. A stock photo, not a patient.
 
 ## Sample pictures
 

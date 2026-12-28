@@ -8,7 +8,7 @@
    TO CONFIRM before launch (search the code for CONFIRM):
      - WhatsApp number (onestweb's own number is used for the demo)
      - opening hours (typical practice hours are used for the demo)
-     - email address, dentist's full name and qualifications
+     - dentist's full first name and HPCSA registration
      - which treatments the practice offers (lib/content.ts)
 
    Sections in this file:
@@ -31,13 +31,14 @@ export const SITE = {
   streetLine2: "Doorn",
   town: "Welkom",
   province: "Free State",
-  postal: "9459", // CONFIRM
+  postal: "9469", // from the business card
   addressLine: "4 Tana Street, Doorn",
   maps: "https://www.google.com/maps/search/?api=1&query=4+Tana+Street,+Doorn,+Welkom",
   mapEmbed: "https://www.google.com/maps?q=4+Tana+Street,+Doorn,+Welkom&output=embed",
   landmark: "On Tana Street in Doorn", // CONFIRM
-  phone: { display: "081 273 9903", tel: "+27812739903" }, // from the practice's Google listing
-  email: "hello@drmakakane.co.za", // CONFIRM: demo address
+  phone: { display: "081 273 9903", tel: "+27812739903" }, // the main number: Google listing, and marked by pen on the business card
+  phone2: { display: "082 488 5067", tel: "+27824885067" }, // second number on the business card
+  email: "drmakakane@yahoo.com", // from the business card
   whatsapp: {
     number: "27672993797", // DEMO: onestweb's own number, so no message reaches the practice. CONFIRM the practice's before launch (was 27812739903)
     message: "Hi Dr P Makakane Dental, I have a question.",
@@ -51,7 +52,10 @@ export const SITE = {
   holidays: "Please call to check public holiday hours.", // CONFIRM
   dentist: {
     name: "Dr P Makakane", // CONFIRM full name
-    title: "Dentist", // CONFIRM: add the exact qualification and HPCSA registration
+    title: "Dental Surgeon", // this and the next two lines are from the business card
+    qualification: "B.D.S. (Russia)",
+    practiceNo: "5450659",
+    // CONFIRM the HPCSA registration before adding it
   },
   credit: { label: "Website by onestweb", href: "https://onestweb.co.za" },
 };

@@ -32,7 +32,7 @@ export const REVIEWS: Review[] = [
 export type Person = { name: string; role: string; text: string; photo: string; pos: string };
 
 export const TEAM: Person[] = [
-  { name: SITE.dentist.name, role: "Dentist and owner", text: "Explains each step before it happens.", photo: "/samples/dentist.webp", pos: "50% 35%" },
+  { name: SITE.dentist.name, role: SITE.dentist.title, text: "Explains each step before it happens.", photo: "/samples/dentist.webp", pos: "50% 35%" },
   { name: "Karim A.", role: "Oral hygienist", text: "Cleaning and gum care, at your pace.", photo: "/samples/hygienist.webp", pos: "50% 40%" },
   { name: "Boitumelo S.", role: "Reception", text: "The first voice you hear when you phone.", photo: "/samples/reception.webp", pos: "50% 30%" },
 ];

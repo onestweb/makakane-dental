@@ -3,34 +3,34 @@
 /* side: wide screens lying down (laptops, tablets and phones on their side) */
 @custom-variant side (@media (orientation: landscape) and (min-width: 640px));
 
-/* Dr P Makakane Dental. Brand source: the crown over a rose root. Pine (#1F4D45) becomes --brand, rose (#D4878F) --accent, flamingo (#F2A7B5) the button, rose-mist (#F8ECEC) the soft surface. Round, unhurried shapes. */
+/* Dr P Makakane Dental. Brand source: the practice's business card. Its indigo (#262262) is --brand, its blue (#1F6FB5) --accent-hover, a lighter step of it (#4AA3DD) --accent, sky (#A9D5F3) the button and hero, blue mist (#EAF2FA) the soft surface. Round, unhurried shapes. */
 :root {
-  --on-dark: #f2a7b5; /* the light accent used on dark grounds */
-  --brand: #1f4d45;
-  --accent: #d4878f;
-  --brand-hover: #173c36;
-  --brand-light: #e6efed;
-  --accent-hover: #c0727a;
-  --accent-light: #f8ecec;
-  --background: #fffbfa;
-  --foreground: #1b2a27;
-  --surface: #f8ecec;
-  --surface-hover: #f2e0e0;
+  --on-dark: #a9d5f3; /* the light accent used on dark grounds */
+  --brand: #262262;
+  --accent: #4aa3dd;
+  --brand-hover: #1b1849;
+  --brand-light: #e8e7f5;
+  --accent-hover: #1f6fb5;
+  --accent-light: #eaf2fa;
+  --background: #fbfcff;
+  --foreground: #1d1a35;
+  --surface: #eaf2fa;
+  --surface-hover: #dae7f4;
   --white: #ffffff;
-  --muted: #5b6663;
-  --border: #ecd9d9;
-  --border-strong: #dcbfc0;
-  --header-background: #1f4d45;
+  --muted: #5a5c73;
+  --border: #d5e1ee;
+  --border-strong: #b9cde1;
+  --header-background: #262262;
   --header-foreground: #ffffff;
-  --focus-ring: #1f4d45;
+  --focus-ring: #262262;
   --shape-control: 999px;
   --shape-card: 40px;
   --shape-media: 999px 999px 36px 36px;
   --container: 78rem;
   --gutter: clamp(1.25rem, 5vw, 3.5rem);
   --motion-ease: cubic-bezier(0.33, 1, 0.68, 1);
-  --hero-shade: color-mix(in oklch, #1f4d45 50%, transparent);
-  --wa-bg: #1f4d45;
+  --hero-shade: color-mix(in oklch, #262262 50%, transparent);
+  --wa-bg: #262262;
   --wa-fg: #ffffff;
 }
 

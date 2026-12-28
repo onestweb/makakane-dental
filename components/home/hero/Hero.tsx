@@ -5,14 +5,14 @@
    ------------------------------------------------------------------
    <Hero />  id="hero"
 
-   A pink poster. One enormous word, "Nervous?", stands behind a woman
+   A sky-blue poster. One enormous word, "Nervous?", stands behind a woman
    who steps out of the arch and looks up at it, smiling. As you scroll
    the word parts to both sides, a pale arch spreads from behind her
    until it fills the screen, and "Take your time." rises in its place.
    The pale colour is the ground of the next section, so the page simply
    carries on. The same on phone, tablet and desktop.
 
-   Layers, back to front: pink ground, pale arch, rose arch, the words,
+   Layers, back to front: sky ground, pale arch, blue arch, the words,
    the woman, the text.
 
    Sizes hang off two numbers on the stage: --f (the big word) and --w
@@ -76,7 +76,7 @@ export default function Hero() {
 
   return (
     <section ref={ref} id="hero" aria-labelledby="hero-heading" className="relative h-[210svh] bg-surface text-brand motion-reduce:h-svh">
-      <div className="sticky top-0 h-svh min-h-[34rem] overflow-hidden bg-[#f2a7b5] [--f:23.5vw] [--t:calc(5.2rem+var(--f)*0.72)] [--w:min(84vw,56svh)] side:min-h-0 side:[--f:min(23.5vw,40svh)] side:[--t:calc(4.6rem+var(--f)*0.67)] side:[--w:min(66svh,36vw)]">
+      <div className="sticky top-0 h-svh min-h-[34rem] overflow-hidden bg-[#a9d5f3] [--f:23.5vw] [--t:calc(5.2rem+var(--f)*0.72)] [--w:min(84vw,56svh)] side:min-h-0 side:[--f:min(23.5vw,40svh)] side:[--t:calc(4.6rem+var(--f)*0.67)] side:[--w:min(66svh,36vw)]">
         <div data-pale aria-hidden="true" className="absolute inset-x-0 -bottom-1 top-[calc(var(--t)+var(--w)*0.12)] mx-auto w-[calc(var(--w)*1.18)] origin-bottom rounded-t-full bg-surface" />
         <div data-rose aria-hidden="true" className="absolute inset-x-0 bottom-[-30vw] top-[calc(var(--t)+var(--w)*0.21)] mx-auto w-[var(--w)] rounded-t-full bg-accent" />
 
